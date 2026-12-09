@@ -152,7 +152,7 @@
       width: 0%;
       z-index: 51;
       transition: width .1s linear;
-      box-shadow: 0 0 12px rgba(var(--gold-rgb), .4);
+      box-shadow: none;
     }
 
     .nav {
@@ -345,9 +345,9 @@
     .btn-gold {
       color: var(--navy);
       background: var(--gold);
-      box-shadow: 0 14px 36px rgba(var(--gold-rgb), .24), inset 0 1px 0 rgba(255,255,255,.45);
+      box-shadow: 0 14px 36px rgba(0, 0, 0, .28), inset 0 1px 0 rgba(255,255,255,.45);
     }
-    .btn-gold:hover { box-shadow: 0 22px 52px rgba(var(--gold-rgb), .35), inset 0 1px 0 rgba(255,255,255,.5); }
+    .btn-gold:hover { box-shadow: 0 22px 52px rgba(0, 0, 0, .28), inset 0 1px 0 rgba(255,255,255,.5); }
 
     .btn-dark {
       color: var(--white);
@@ -533,7 +533,7 @@
       height: 8px;
       background: var(--gold);
       transform: rotate(45deg);
-      box-shadow: 0 0 14px rgba(var(--gold-rgb), .55);
+      box-shadow: none;
     }
 
     h1, h2, h3, p { margin: 0; }
@@ -619,7 +619,7 @@
       height: 7px;
       border-radius: 50%;
       background: var(--gold);
-      box-shadow: 0 0 12px rgba(var(--gold-rgb), .55);
+      box-shadow: none;
       flex: 0 0 auto;
     }
 
@@ -747,22 +747,11 @@
       display: flex;
       flex-direction: column;
     }
-    .service-card::before {
-      content: '';
-      position: absolute;
-      top: 0; left: 0; right: 0;
-      height: 3px;
-      background: linear-gradient(90deg, var(--gold), var(--gold));
-      transform: scaleX(0);
-      transform-origin: left;
-      transition: transform .6s cubic-bezier(.22,1,.36,1);
-    }
     .service-card:hover {
       transform: translateY(-7px);
       border-color: rgba(var(--old-gold-rgb), .4);
       box-shadow: 0 28px 64px rgba(var(--navy-rgb), .1), 0 0 0 1px rgba(var(--gold-rgb), .08);
     }
-    .service-card:hover::before { transform: scaleX(1); }
     .service-card::after {
       content: '';
       position: absolute;
@@ -880,7 +869,7 @@
       width: 8px; height: 8px;
       background: var(--gold);
       transform: rotate(45deg);
-      box-shadow: 0 0 12px rgba(var(--gold-rgb), .4);
+      box-shadow: none;
     }
 
     .fit h2,
@@ -1009,14 +998,6 @@
       border: 1px solid rgba(var(--gold-rgb), .07);
       display: flex;
       flex-direction: column;
-    }
-    .sector-card::before {
-      content: '';
-      position: absolute;
-      top: 0; left: 0; right: 0;
-      height: 3px;
-      background: linear-gradient(90deg, var(--gold), transparent);
-      opacity: .7;
     }
     .sector-card:hover {
       transform: translateY(-6px);
@@ -1175,15 +1156,6 @@
     .testimonial-card:hover {
       transform: translateY(-5px);
       box-shadow: 0 22px 56px rgba(var(--navy-rgb), .08);
-    }
-    .testimonial-card::before {
-      content: '';
-      position: absolute;
-      top: 0; left: 0; right: 0;
-      height: 3px;
-      background: linear-gradient(90deg, var(--gold), var(--gold));
-      opacity: .6;
-      border-radius: var(--radius) var(--radius) 0 0;
     }
     .quote-mark {
       font-family: Georgia, serif;
@@ -1877,7 +1849,7 @@
     .form-input:focus { border-color: var(--esmeralda); box-shadow: 0 0 0 3px rgba(31, 111, 92, .18); }
     .form-consent input { accent-color: var(--esmeralda); }
     .btn-dark, .btn-dark:hover { border-color: var(--esmeralda-claro); }
-    .btn-gold { box-shadow: 0 10px 28px rgba(var(--gold-rgb), .18); }
+    .btn-gold { box-shadow: 0 10px 28px rgba(0, 0, 0, .28); }
     .fit-step-icon b { color: var(--grafito-900); }
     .hero-cuadra a, .tech-link { color: var(--esmeralda-claro); border-bottom-color: rgba(63, 181, 150, .5); }
     .tech-link { border-bottom: 0; }
@@ -2098,7 +2070,6 @@
       <div class="hero-line"></div>
       <div class="container">
         <div class="hero-content">
-          <div class="eyebrow reveal">Contabilidad con tecnología para pymes</div>
           <h1 id="hero-title" class="reveal reveal-delay-1">Ordenamos tu empresa para que decidas con claridad y <span class="accent">cumplas sin sorpresas.</span></h1>
           <p class="hero-lead reveal reveal-delay-2">Acompañamiento contable, laboral y administrativo con una reunión inicial de 20 minutos, prioridades claras y seguimiento mensual.</p>
           <div class="hero-actions reveal reveal-delay-3">
@@ -2142,7 +2113,6 @@
             <figcaption><strong>Katerine Rozas</strong><span>Fundadora</span></figcaption>
           </figure>
           <div class="about-text reveal reveal-delay-1">
-            <small>QUIÉNES SOMOS</small>
             <h2>Una firma nueva, con criterio contable y tecnología propia.</h2>
             <p>Griffin Asesores nació en Coquimbo en enero de 2026 para que las pymes ordenen su contabilidad, sus remuneraciones y sus obligaciones sin depender de la urgencia.</p>
             <p>La lidera Katerine Rozas, ingeniera de ejecución en administración y estudiante de Contador Auditor, con experiencia en la contabilidad y los recursos humanos de una empresa de 70 personas. Cuenta con el respaldo de una contadora con más de 30 años de trayectoria.</p>
@@ -2163,7 +2133,6 @@
     <section class="services" id="servicios">
       <div class="container">
         <div class="section-title reveal">
-          <small>Servicios</small>
           <h2>Servicios para bajar riesgo, recuperar orden y operar mejor.</h2>
           <p>Partimos con una reunión inicial de 20 minutos y definimos un alcance realista. No se trata de venderte todo: se trata de resolver primero lo que más exposición, atraso o desorden genera.</p>
         </div>
@@ -2228,7 +2197,6 @@
     <section class="tech" id="tecnologia">
       <div class="container">
         <div class="section-title reveal">
-          <small>Nuestra tecnología</small>
           <h2>Tecnología propia al servicio de tu contabilidad.</h2>
         </div>
         <div class="tech-grid">
@@ -2251,7 +2219,6 @@
     <section class="fit">
       <div class="container fit-shell">
         <div class="reveal">
-          <small>Cómo trabajamos</small>
           <h2>Tu empresa no es una plantilla. Nuestros servicios tampoco.</h2>
           <p>La mayoría de los problemas contables y laborales no aparecen de golpe: se acumulan por falta de rutinas, respaldos y responsables claros. Por eso evaluamos volumen, complejidad tributaria, equipo, documentos y nivel de orden actual.</p>
           <p class="fit-quote">Primero ordenamos prioridades; después cotizamos el trabajo real.</p>
@@ -2278,7 +2245,6 @@
     <section class="sectors" id="sectores">
       <div class="container">
         <div class="section-title reveal">
-          <small>Experiencia por sectores</small>
           <h2>Entendemos tu industria, hablamos tu idioma.</h2>
         </div>
         <div class="sector-grid">
@@ -2288,7 +2254,6 @@
         </div>
         <div class="sector-focus reveal">
           <div>
-            <small>Foco pyme operativa</small>
             <h3>Comercios, distribuidoras y negocios con proveedores.</h3>
             <p>Para comercios, distribuidoras, verdulerías, florerías, tiendas de mascotas, mariscos y negocios con movimiento diario, ayudamos a ordenar ventas, compras, F29, pagos, remuneraciones y flujo mensual.</p>
           </div>
@@ -2305,7 +2270,6 @@
     <section class="proof">
       <div class="container">
         <div class="section-title reveal">
-          <small>Lo que buscamos que sientas</small>
           <h2>Seguridad, confianza y claridad desde el primer contacto.</h2>
           <p>Queremos que entiendas qué está pasando en tu empresa, qué falta ordenar y cuál es el siguiente paso razonable.</p>
         </div>
@@ -2335,7 +2299,6 @@
     <section class="testimonials">
       <div class="container">
         <div class="section-title reveal">
-          <small>Cuándo nos llaman</small>
           <h2>Problemas concretos que ordenamos contigo.</h2>
           <p>La asesoría funciona mejor cuando aterriza en situaciones reales: atrasos, fiscalizaciones, documentos dispersos o decisiones sin información confiable.</p>
         </div>
@@ -2380,7 +2343,6 @@
     <section class="faq" id="faq">
       <div class="container faq-shell">
         <div class="reveal">
-          <small>Preguntas frecuentes</small>
           <h2>Resolvemos tus dudas antes de agendar.</h2>
           <p>Lo que más nos preguntan empresas que están evaluando externalizar su contabilidad, RRHH o administración.</p>
         </div>
@@ -2408,7 +2370,6 @@
     <section class="checklist-banner" id="checklist-laboral">
       <div class="container checklist-shell">
         <div>
-          <small>Recurso gratuito</small>
           <h2>Checklist laboral para evitar multas.</h2>
           <p>Solicita gratis el checklist de errores frecuentes ante la Dirección del Trabajo. Es útil para revisar contratos, jornadas, liquidaciones, cotizaciones y documentos clave antes de una fiscalización.</p>
         </div>
@@ -2422,7 +2383,6 @@
     <section class="resource" id="mini-diagnostico">
       <div class="container resource-shell">
         <div class="reveal">
-          <small>Mini diagnóstico</small>
           <h2>Cuéntanos qué quieres ordenar primero.</h2>
           <p>Déjanos tus datos y una breve descripción de tu situación. Te respondemos con próximos pasos concretos para contabilidad, RRHH, tecnología o gestión administrativa.</p>
           <form class="resource-form" action="https://formsubmit.co/contacto@griffinasesores.cl" method="POST">
@@ -2438,6 +2398,10 @@
             <div class="form-group">
               <label for="rc-email">Email</label>
               <input type="email" id="rc-email" name="email" class="form-input" placeholder="nombre@empresa.cl" required>
+            </div>
+            <div class="form-group">
+              <label for="rc-telefono">Teléfono o WhatsApp (opcional)</label>
+              <input type="tel" id="rc-telefono" name="telefono" class="form-input" placeholder="+56 9 1234 5678" autocomplete="tel">
             </div>
             <div class="form-group">
               <label for="rc-area">Área a ordenar</label>
@@ -2485,7 +2449,6 @@
     <section class="cta" id="contacto">
       <div class="container cta-shell">
         <div class="reveal">
-          <small>Hablemos de tu empresa</small>
           <h2>Agenda tu reunión inicial de 20 minutos y salgamos del desorden con un plan claro.</h2>
         </div>
         <div class="cta-actions reveal reveal-delay-1">
