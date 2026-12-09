@@ -136,7 +136,7 @@
       width: 0%;
       z-index: 51;
       transition: width .1s linear;
-      box-shadow: 0 0 12px rgba(var(--gold-rgb), .4);
+      box-shadow: none;
     }
 
     .nav {
@@ -327,9 +327,9 @@
     .btn-gold {
       color: var(--navy);
       background: var(--gold);
-      box-shadow: 0 14px 36px rgba(var(--gold-rgb), .24), inset 0 1px 0 rgba(255,255,255,.45);
+      box-shadow: 0 14px 36px rgba(0, 0, 0, .28), inset 0 1px 0 rgba(255,255,255,.45);
     }
-    .btn-gold:hover { box-shadow: 0 22px 52px rgba(var(--gold-rgb), .35), inset 0 1px 0 rgba(255,255,255,.5); }
+    .btn-gold:hover { box-shadow: 0 22px 52px rgba(0, 0, 0, .28), inset 0 1px 0 rgba(255,255,255,.5); }
 
     .btn-dark {
       color: var(--white);
@@ -471,7 +471,7 @@
       height: 8px;
       background: var(--gold);
       transform: rotate(45deg);
-      box-shadow: 0 0 12px rgba(var(--gold-rgb), .4);
+      box-shadow: none;
     }
     h1 {
       margin: 0;
@@ -548,7 +548,7 @@
       left: 18px;
       background: linear-gradient(135deg, var(--gold), var(--gold));
       color: var(--navy);
-      font-size: .68rem;
+      font-size: .75rem;
       font-weight: 800;
       text-transform: uppercase;
       letter-spacing: .1em;
@@ -725,7 +725,7 @@
       height: 8px;
       background: var(--gold);
       transform: rotate(45deg);
-      box-shadow: 0 0 12px rgba(var(--gold-rgb), .4);
+      box-shadow: none;
     }
     .newsletter h2 {
       font-family: Cinzel, Georgia, serif;
@@ -967,7 +967,7 @@
     .form-input:focus { border-color: var(--esmeralda); box-shadow: 0 0 0 3px rgba(31, 111, 92, .18); }
     .form-consent input { accent-color: var(--esmeralda); }
     .btn-dark, .btn-dark:hover { border-color: var(--esmeralda-claro); }
-    .btn-gold { box-shadow: 0 10px 28px rgba(var(--gold-rgb), .18); }
+    .btn-gold { box-shadow: 0 10px 28px rgba(0, 0, 0, .28); }
     .hero-cuadra a, .tech-link { color: var(--esmeralda-claro); border-bottom-color: rgba(63, 181, 150, .5); }
     .tech-link { border-bottom: 0; }
     .tech-card.tech-cuadra { border-color: rgba(79, 209, 165, .45); }
@@ -1094,7 +1094,6 @@
   <main>
     <section class="page-hero">
       <div class="container page-hero-content">
-        <small>Blog</small>
         <h1>Recursos, guías y opiniones<br>para tu empresa.</h1>
         <p class="page-hero-lead">Publicamos contenido práctico sobre contabilidad, cumplimiento laboral, tecnología y gestión para que tomes mejores decisiones.</p>
       </div>
@@ -1175,7 +1174,6 @@
     <section class="newsletter">
       <div class="container newsletter-shell">
         <div class="reveal">
-          <small>Suscríbete</small>
           <h2>Recibe contenido útil directamente en tu correo.</h2>
           <p>Solo enviamos recursos prácticos sobre contabilidad, RRHH y cumplimiento. Sin spam, sin promesas huecas. Puedes darte de baja cuando quieras.</p>
         </div>
@@ -1209,7 +1207,6 @@
     <section class="cta" id="contacto">
       <div class="container cta-shell">
         <div class="reveal">
-          <small>Hablemos de tu empresa</small>
           <h2>Agenda tu diagnóstico gratuito y descubre cómo podemos ayudarte a crecer.</h2>
         </div>
         <div class="cta-actions reveal reveal-delay-1">

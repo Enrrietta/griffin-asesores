@@ -151,7 +151,7 @@
       width: 0%;
       z-index: 51;
       transition: width .1s linear;
-      box-shadow: 0 0 12px rgba(var(--gold-rgb), .4);
+      box-shadow: none;
     }
 
     .nav {
@@ -344,9 +344,9 @@
     .btn-gold {
       color: var(--navy);
       background: var(--gold);
-      box-shadow: 0 14px 36px rgba(var(--gold-rgb), .24), inset 0 1px 0 rgba(255,255,255,.45);
+      box-shadow: 0 14px 36px rgba(0, 0, 0, .28), inset 0 1px 0 rgba(255,255,255,.45);
     }
-    .btn-gold:hover { box-shadow: 0 22px 52px rgba(var(--gold-rgb), .35), inset 0 1px 0 rgba(255,255,255,.5); }
+    .btn-gold:hover { box-shadow: 0 22px 52px rgba(0, 0, 0, .28), inset 0 1px 0 rgba(255,255,255,.5); }
 
     .btn-dark {
       color: var(--white);
@@ -532,7 +532,7 @@
       height: 8px;
       background: var(--gold);
       transform: rotate(45deg);
-      box-shadow: 0 0 14px rgba(var(--gold-rgb), .55);
+      box-shadow: none;
     }
 
     h1, h2, h3, p { margin: 0; }
@@ -618,7 +618,7 @@
       height: 7px;
       border-radius: 50%;
       background: var(--gold);
-      box-shadow: 0 0 12px rgba(var(--gold-rgb), .55);
+      box-shadow: none;
       flex: 0 0 auto;
     }
 
@@ -746,22 +746,11 @@
       display: flex;
       flex-direction: column;
     }
-    .service-card::before {
-      content: '';
-      position: absolute;
-      top: 0; left: 0; right: 0;
-      height: 3px;
-      background: linear-gradient(90deg, var(--gold), var(--gold));
-      transform: scaleX(0);
-      transform-origin: left;
-      transition: transform .6s cubic-bezier(.22,1,.36,1);
-    }
     .service-card:hover {
       transform: translateY(-7px);
       border-color: rgba(var(--old-gold-rgb), .4);
       box-shadow: 0 28px 64px rgba(var(--navy-rgb), .1), 0 0 0 1px rgba(var(--gold-rgb), .08);
     }
-    .service-card:hover::before { transform: scaleX(1); }
     .service-card::after {
       content: '';
       position: absolute;
@@ -879,7 +868,7 @@
       width: 8px; height: 8px;
       background: var(--gold);
       transform: rotate(45deg);
-      box-shadow: 0 0 12px rgba(var(--gold-rgb), .4);
+      box-shadow: none;
     }
 
     .fit h2,
@@ -1008,14 +997,6 @@
       border: 1px solid rgba(var(--gold-rgb), .07);
       display: flex;
       flex-direction: column;
-    }
-    .sector-card::before {
-      content: '';
-      position: absolute;
-      top: 0; left: 0; right: 0;
-      height: 3px;
-      background: linear-gradient(90deg, var(--gold), transparent);
-      opacity: .7;
     }
     .sector-card:hover {
       transform: translateY(-6px);
@@ -1174,15 +1155,6 @@
     .testimonial-card:hover {
       transform: translateY(-5px);
       box-shadow: 0 22px 56px rgba(var(--navy-rgb), .08);
-    }
-    .testimonial-card::before {
-      content: '';
-      position: absolute;
-      top: 0; left: 0; right: 0;
-      height: 3px;
-      background: linear-gradient(90deg, var(--gold), var(--gold));
-      opacity: .6;
-      border-radius: var(--radius) var(--radius) 0 0;
     }
     .quote-mark {
       font-family: Georgia, serif;
@@ -1927,7 +1899,6 @@
       margin: 0 auto;
       padding: 40px;
       border: 1px solid var(--line);
-      border-left: 4px solid var(--old-gold);
       border-radius: var(--radius);
       background: var(--white);
     }
@@ -1956,7 +1927,7 @@
     .form-input:focus { border-color: var(--esmeralda); box-shadow: 0 0 0 3px rgba(31, 111, 92, .18); }
     .form-consent input { accent-color: var(--esmeralda); }
     .btn-dark, .btn-dark:hover { border-color: var(--esmeralda-claro); }
-    .btn-gold { box-shadow: 0 10px 28px rgba(var(--gold-rgb), .18); }
+    .btn-gold { box-shadow: 0 10px 28px rgba(0, 0, 0, .28); }
     .fit-step-icon b { color: var(--grafito-900); }
     .hero-cuadra a, .tech-link { color: var(--esmeralda-claro); border-bottom-color: rgba(63, 181, 150, .5); }
     .tech-link { border-bottom: 0; }
@@ -2114,7 +2085,6 @@
   <main id="inicio">
     <section class="legal-hero" aria-labelledby="privacidad-titulo">
       <div class="container">
-        <div class="eyebrow">Privacidad</div>
         <h1 id="privacidad-titulo">Política de privacidad</h1>
         <p>Explicamos qué datos personales recogemos en este sitio, para qué los usamos y cómo puedes ejercer tus derechos.</p>
       </div>
