@@ -12,6 +12,8 @@ on:
     branches: [main]
     paths:
       - '*.html'
+      - 'sitemap.xml'
+      - 'robots.txt'
       - 'assets/**'
       - 'wrangler.jsonc'
       - '.github/workflows/desplegar.yml'
@@ -55,6 +57,7 @@ jobs:
         run: |
           mkdir dist
           cp ./*.html dist/
+          cp sitemap.xml robots.txt dist/
           cp -r assets dist/assets
           find dist -type f | sort
 

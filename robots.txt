@@ -1,0 +1,6 @@
+# Cloudflare agrega sus propias reglas (señales de contenido y bots de
+# entrenamiento) antes de estas líneas.
+User-agent: *
+Allow: /
+
+Sitemap: https://griffinasesores.cl/sitemap.xml
